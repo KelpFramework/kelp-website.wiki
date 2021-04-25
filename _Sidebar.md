@@ -1,4 +1,8 @@
-#### [Wiki Home](Home)
+[Wiki Home](Home)
+
+### General
+* [Navbar](web_components_navbar)
+* [Footer](web_components_footer)
 
 ### Main Pages
 * [Home](web_home)
@@ -13,7 +17,19 @@
 * [Register](web_register)
 
 ### User Pages
+* [User Profile](web_user)
+* [Your Profile](web_profile)
+* [Your Plugins](web_user_plugins)
+* [Settings](web_user_settings)
+* [Suspended Page](web_user_suspended)
 
 ### ACP Pages
+* [ACP - Home](web_acp_home)
+* [ACP - Extensions](web_acp_extensions)
+* [ACP - Plugins](web_acp_plugins)
+* [ACP - User Reports](web_acp_users)
 
 ### Additional Pages
+* [Error Page](web_error-page)
+* [Search result Navigation](web_search_nav)
+* [Cookies Cleared](web_cookies-cleared)

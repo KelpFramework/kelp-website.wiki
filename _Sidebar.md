@@ -1,5 +1,7 @@
+#### [Wiki Home](Home)
+
 ### Main Pages
-- [Home](Home)
+- [Home](web_home)
 
 ### User Pages
 

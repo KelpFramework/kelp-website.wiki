@@ -1,5 +1,5 @@
 ### Main Pages
-- [Home](Home.md)
+- [Home](Home)
 
 ### User Pages
 

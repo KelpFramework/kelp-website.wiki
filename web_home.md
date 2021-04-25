@@ -1,4 +1,4 @@
-## Home
+# Home
 
 ![](https://github.com/KelpFramework/kelp-website/raw/master/.github/img/screenshots/index_01.png)
 

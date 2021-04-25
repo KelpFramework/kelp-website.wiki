@@ -2,6 +2,7 @@
 
 ### Main Pages
 - [Home](web_home)
+- [Extension Navigation](web_extension_nav)
 
 ### User Pages
 

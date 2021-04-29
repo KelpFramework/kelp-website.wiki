@@ -1,3 +1,5 @@
+# Navbar
+
 ### General Functions
 * Navigation
 * Search

@@ -33,3 +33,8 @@
 * [Error Page](web_error-page)
 * [Search result Navigation](web_search_nav)
 * [Cookies Cleared](web_cookies-cleared)
+
+### Legal Pages
+* [Imprint](web_imprint)
+* [Privacy Policy](web_privacy-policy)
+* [Community Guidelines](web_community-guidelines)

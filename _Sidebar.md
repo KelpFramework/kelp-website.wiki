@@ -2,7 +2,7 @@
 
 ### General
 * [Navbar](web_components_navbar)
-* [Footer](web_components_footer)
+* [Footer](web_components_lower)
 
 ### Main Pages
 * [Home](web_home)

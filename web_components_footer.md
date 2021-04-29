@@ -1,4 +1,4 @@
-# Footer
+# Page-Footer
 ![footer image](https://github.com/KelpFramework/kelp-website/blob/master/.github/img/wiki/footer_01.png)
 ## Link Groups
 * Seapipe

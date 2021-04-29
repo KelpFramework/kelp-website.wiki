@@ -1,5 +1,5 @@
 # Navbar
-
+![navbar image](https://github.com/KelpFramework/kelp-website/blob/master/.github/img/wiki/navbar_01.png)
 ## General Functions
 * [Navigation](#navigation)
 * [Search](#search)

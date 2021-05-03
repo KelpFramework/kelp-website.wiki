@@ -10,7 +10,7 @@
     * [Extension Page](web_extensions_page)
 * [Plugin Navigation](web_plugins_nav)
     * [Plugin Page](web_plugins_page)
-    * [Plugin Page (Owner)](web_plugins_page)
+    * [Plugin Page (Owner)](web_plugins_page#plugin-owner-view)
     * [Create Plugin](web_plugins_new)
     * [Report Plugin](web_plugins_report)
 * [Getting Started](web_getting-started)

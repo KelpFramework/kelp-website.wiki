@@ -5,4 +5,4 @@ The Extensions are split in two parts:
 * Pinned Extensions
 * All Extensions
 
-The state of an extension can be set from [ACP - Extensions](web_acp_extensions)
+Extensions can be configured from [ACP - Extensions](web_acp_extensions)

@@ -8,3 +8,6 @@ This information contains:
 * Creator
 * Date of creation
 * Amount of downloads
+
+---
+`Route: /extensions/<extension id>`

@@ -14,3 +14,6 @@ The right section contains a list of all plugins with some information about the
 If you are logged in, you can also see buttons for:
 * creating a new plugin
 * listing your plugins
+
+---
+`Route: /plugins`

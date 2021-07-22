@@ -6,3 +6,6 @@ The Extensions are split in two parts:
 * All Extensions
 
 Extensions can be configured from [ACP - Extensions](web_acp_extensions)
+
+---
+`Route: /extensions`

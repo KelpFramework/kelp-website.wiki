@@ -14,3 +14,6 @@
     * [Imprint](web_imprint)
     * [Privacy Policy](web_privacy-policy)
     * [Community Guidelines](web_community-guidelines)
+
+---
+`Route: <all non-special pages>`

@@ -12,3 +12,6 @@ The different report types can be specified in the webserver's `configuration.py
 ```diff
 @@ Reports are not Anonymous! Your username will be exposed to the admins. @@
 ```
+
+---
+`Route: /plugins/<plugin uuid>/report`

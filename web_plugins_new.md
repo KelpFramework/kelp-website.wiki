@@ -8,3 +8,6 @@ By creating a Kelp Plugin you agree to our [Community Guidelines](web_community-
 
 For more information on what values can be set please have a look at the [Plugin Page Wiki](web_plugin_page) \
 All these values can be changed at a later time by the [Plugin Page Owner](web_plugin_page#plugin-owner-view)
+
+---
+`Route: /plugins/new`

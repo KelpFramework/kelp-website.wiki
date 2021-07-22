@@ -1,5 +1,3 @@
-`Route: <all non-special pages>`
-
 # Navbar
 ![navbar image](https://github.com/KelpFramework/kelp-website/blob/master/.github/img/wiki/navbar_01.png)
 ## General Functions
@@ -24,3 +22,6 @@ The search offers two search modes:
 ### Login and User
 * Button with link to [Login](web_login)
 * Dropdown with Profile related links
+
+---
+`Route: <all non-special pages>`

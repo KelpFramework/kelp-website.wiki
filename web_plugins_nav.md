@@ -1,5 +1,5 @@
 # Plugin Navigation
-This page provides a list of all Kelp Extensions.
+This page provides a list of all available Kelp Plugins.
 ![plugin nav image](https://github.com/KelpFramework/kelp-website/blob/master/.github/img/wiki/plugins_nav_01.png)
 
 The section on the left is used to filter all plugins by tags and a custom string

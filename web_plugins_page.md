@@ -41,3 +41,6 @@ In the section on the right there are also options which allow you to:
 * Delete the plugin
 
 At the bottom of the page there is also a link which allows you to preview your plugin page.
+
+---
+`Route: /plugins/<plugin uuid>`
